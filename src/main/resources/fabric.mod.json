@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "whosepack",
+  "version": "${version}",
+  "name": "WhosePack",
+  "description": "Press E to open a random player's inventory and loot it.",
+  "authors": [
+    "WhosePack"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.whosepack.WhosePackMod"
+    ],
+    "client": [
+      "com.whosepack.client.WhosePackClient"
+    ]
+  },
+  "mixins": [
+    "whosepack.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
